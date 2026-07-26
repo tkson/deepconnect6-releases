@@ -3,7 +3,7 @@
 딥러닝 신경망 + 수읽기 탐색 AI 와 두는 정통 육목 (Connect6) Android 앱입니다.
 매 턴 돌을 두 개씩 놓아 먼저 여섯 개를 이으면 승리합니다.
 
-**[⬇ 최신 APK 다운로드 (Releases)](https://github.com/tkson/deepconnect6-releases/releases/latest)**
+**[⬇ 최신 APK 다운로드 (Releases)](https://github.com/jadenboard/deepconnect6-releases/releases/latest)**
 
 - 3단계 난이도 (초급 / 중급 / 고급 — 신경망 + 깊은 수읽기)
 - 다크 모드, 수순 번호·마지막 수 표시
